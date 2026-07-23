@@ -1,0 +1,1050 @@
+--- Page 1 ---
+Chapter # 12
+The Impact of AI on Society,
+Human Relationships, and Ethics
+Learning Outcomes
+By the end of this unit, the students will be able to:
+* engage in extended discussions and critiques considering other speakers'
+viewpoints and presenting one's own with clarity.
+* link new facts, terms, and concepts with prior knowledge.
+* reading to analyse descriptive/argumentative/persuasive essays.
+* change tense in indirect/direct speech (present, past and perfect tenses, future,
+modals, time and questions, orders, requests, suggestions and advice) in
+narrative paragraphs.
+* write multiple paragraphs essays or stories, poems or playscript using mechanics
+for correct writing.
+
+(Artificial Intelligence (AI) is a branch of technology that enables machines to perform tasks that
+typically require human intelligence. These tasks include learning, problem-solving, language
+processing, and decision-making. This unit explores how AI influences these areas, the benefits and
+challenges it presents, and the need for ethical considerations in its use.)
+
+مصنوعی ذہانت (AI) ٹیکنالوجی کی ایک شاخ ہے جو مشینوں کو ایسے کام انجام دینے کے قابل بناتی ہے جو عام طور پر انسانی ذہانت کے متقاضی ہوتے ہیں۔
+ان کاموں میں سیکھنا، مسئلے حل کرنا، زبان کو سمجھنا اور فیصلے کرنا شامل ہیں۔ یہ یونٹ اس بات کا جائزہ لیتا ہے کہ AI ان شعبوں کو کیسے متاثر کرتا ہے، اس
+کے فوائد اور چیلنجز کیا ہیں، اور اس کے استعمال میں اخلاقی پہلوؤں پر غور کرنے کی کیوں ضرورت ہے۔
+
+Theme
+The theme of this unit, "The Impact of AI on Society, Human Relationships, and Ethics," delves
+into the transformative role that artificial intelligence (AI) plays in modern life. It explores how AI
+is reshaping various sectors, from healthcare and education to entertainment and finance,
+enhancing efficiency and opening new possibilities. At the same time, the unit examines the
+consequences of AI's pervasive presence on human relationships, considering how it alters
+communication, connection, and social interactions. Ethical issues also take centre stage, as the
+unit challenges students to reflect on concerns such as privacy, bias in AI, and the accountability
+of those who develop and deploy these technologies. Through this exploration, students will
+critically engage with the benefits and risks of AI, while reflecting on the broader implications it
+holds for both society and individuals.
+
+اس یونٹ کا موضوع "معاشرے، انسانی تعلقات، اور اخلاقیات پر مصنوعی ذہانت (AI) کا اثر " جدید زندگی میں AI کے انقلابی کردار کو واضح کرتا ہے۔ یہ
+یونٹ اس بات کا جائزہ لیتا ہے کہ کس طرح AI مختلف شعبوں جیسے صحت، تعلیم، تفریح اور مالیات کو نئے انداز سے تشکیل دے رہا ہے، کارکردگی میں
+اضافہ کر رہا ہے اور نئی راہیں کھول رہا ہے۔ اس وقت، یونٹ یہ بھی دریافت کرتا ہے کہ AI کی ہر جگہ موجودگی انسانی تعلقات پر کیا اثر ڈال رہی ہے یہ
+رابطے، میل جول اور سماجی رویوں کو کس طرح بدل رہی ہے۔ اخلاقی مسائل بھی اس یونٹ کا ایک اہم حصہ ہیں، کیونکہ یہ طلبہ کو اس بات پر سوچنے کی
+دعوت دیتا ہے کہ رازداری، AI میں تعصب، اور ان ٹیکنالوجیز کو بنانے اور استعمال کرنے والوں کی ذمہ داری جیسے معاملات پر کیا موقف اپنایا جائے۔ اس
+مطالعے کے ذریعے، طلبہ نہ صرف AI کے فوائد اور خطرات کو تنقیدی انداز میں پرکھیں گے بلکہ یہ بھی غور کریں گے کہ اس کا وسیع تر معاشرے اور
+انفرادی زندگی پر کیا پڑتا ہے۔
+
+studyplusplus.com
+
+--- Page 2 ---
+Synopsis
+The text explores the impact of Artificial Intelligence (AI) on society, human relationships, and
+ethical concerns. It begins by explaining what AI is and how it is used in key sectors like
+healthcare, education, finance, and entertainment to enhance performance and accuracy. The
+text highlights both the benefits (such as personalized learning and disease diagnosis) and
+challenges, especially the threat to jobs due to automation.
+It further explains how AI affects human relationships, making communication easier but also
+reducing face-to-face interactions and emotional connections. The ethical section of the text
+discusses issues like privacy violations, biased AI decisions, lack of accountability, and the use
+of AI to create harmful fake content.
+Finally, the text emphasizes the need for responsible AI usage, suggesting transparency,
+fairness, privacy protection, accountability, and continuous monitoring as guiding principles.
+The unit encourages students to critically think about both the positive and negative
+implications of AI on modern life.
+
+خلاصہ:
+یہ متن مصنوعی ذہانت (AI) کے معاشرے، انسانی تعلقات اور اخلاقی پہلوؤں پر اثرات کا جائزہ لیتا ہے۔ ابتدا میں یہ وضاحت کی گئی ہے کہ AI کیا ہے اور
+کس طرح یہ صحت، تعلیم، مالیات، اور تفریح جیسے اہم شعبوں میں کارکردگی اور درستگی کو بہتر بنانے کے لیے استعمال ہو رہی ہے۔
+متن میں AI کے فوائد (مثلاً ذاتی نوعیت کی تعلیم اور بیماریوں کی تشخیص) کے ساتھ ساتھ چیلنجز بھی بیان کیے گئے ہیں، خاص طور پر خودکاری کے باعث
+ملازمتوں کے خاتمے کا خطرہ۔
+یہ بھی وضاحت کی گئی ہے کہ AI انسانی تعلقات پر کس طرح اثر انداز ہو رہی ہے ۔ رابطہ آسان تو ہو گیا ہے لیکن بالمشافہ ملاقاتیں اور جذباتی ربط کم ہو رہے
+ہیں۔
+اخلاقی حصے میں راز داری کی خلاف ورزی، AI کے متعصب فیصلے، ذمہ داری کی کمی اور جعلی مواد بنانے جیسے مسائل پر روشنی ڈالی گئی ہے۔
+آخر میں متن اس بات پر زور دیتا ہے کہ AI کو ذمہ داری سے استعمال کرنا ضروری ہے۔ اس کے لیے شفافیت، انصاف، راز داری کا تحفظ، جواب دہی اور
+مسلسل نگرانی جیسے اصول اپنانے کی تجویز دی گئی ہے۔ یہ یونٹ طلبہ کو دعوت دیتا ہے کہ وہ AI کے فائدے اور نقصانات پر تنقیدی انداز میں غور کریں اور
+اس کے معاشرے اور فرد پر پڑنے والے اثرات کا جائزہ لیں۔
+
+Pre-reading
+1. What kinds of technology do you use regularly? e.g., smartphones, computers, social
+media, etc.
+آپ باقاعدگی سے کون سی ٹیکنالوجی استعمال کرتے ہیں؟ مثلاً اسمارٹ فون، کمپیوٹر، سوشل میڈیا وغیرہ۔
+Ans. I regularly use smartphones, computers, and social media platforms like WhatsApp,
+YouTube, and Facebook for communication, learning, and entertainment.
+میں باقاعدگی سے اسمارٹ فون، کمپیوٹر، اور سوشل میڈیا پلیٹ فارمز جیسے واٹس ایپ، یوٹیوب اور فیس بک استعمال کرتا/کرتی ہوں تاکہ رابطہ قائم رکھ
+سکوں، سیکھ سکوں اور تفریح حاصل کر سکوں۔
+2. How do you think technology has impacted the way you work, communicate, or
+learn?
+آپ کے خیال میں ٹیکنالوجی نے آپ کے کام کرنے، بات چیت کرنے یا سیکھنے کے طریقے کو کیسے متاثر کیا ہے؟
+
+--- Page 3 ---
+Ans. Technology has made work faster and more efficient. It allows me to communicate instantly
+and access information anytime, which has improved the way I learn and stay updated.
+ٹیکنالوجی نے کام کو تیز تر اور مؤثر بنایا ہے۔ یہ مجھے فوراً بات چیت کرنے اور ہر وقت معلومات حاصل کرنے کی سہولت دیتی ہے، جس سے سیکھنے اور باخبر رہنے
+کے طریقے بہتر ہوئے ہیں۔
+3. Have you ever heard of Artificial Intelligence (AI)? In what contexts have you
+encountered it?
+کیا آپ نے کبھی مصنوعی ذہانت (AI) کے بارے میں سنا ہے؟ آپ نے اسے کن مواقع پر دیکھا یا استعمال کیا ہے؟
+Ans. Yes, I have heard of Artificial Intelligence. I have seen it in apps like Google Assistant,
+YouTube recommendations, and online translation tools.
+جی ہاں، میں نے مصنوعی ذہانت کے بارے میں سنا ہے۔ میں نے اسے گوگل اسسٹنٹ، یوٹیوب کی سفارشات، اور آن لائن ترجمہ کرنے والے ٹولز میں دیکھا
+ہے۔
+4. Have you ever used an AI-powered app or service? If so, which one(s)?
+کیا آپ نے کبھی کسی AI سے چلنے والی ایپ یا سروس استعمال کی ہے؟ اگر ہاں، تو کون سی؟
+Ans. Yes, I have used AI-powered apps such as Google Translate, ChatGPT, and Google Maps for
+directions and help.
+جی ہاں، میں نے گوگل ٹرانسلیٹ، چیٹ جی پی ٹی، اور گوگل میپس جیسی AI سے چلنے والی ایپس استعمال کی ہیں تاکہ راستے معلوم کر سکوں اور مدد حاصل کر
+سکوں۔
+
+Translation of lesson - Paragraph wise
+1. Artificial Intelligence (AI) is a transformative
+force that has redefined how people live, work,
+and interact. It is a branch of computer science
+that enables machines to perform tasks
+typically requiring human intelligence, such as
+learning, problem-solving, decision-making,
+language processing, and visual recognition. In
+recent decades, AI has become a central
+technology in various sectors, including
+healthcare, education, finance, and
+entertainment.
+مصنوعی ذہانت (AI) ایک انقلابی طاقت ہے جس نے لوگوں کے جینے، کام
+کرنے اور ایک دوسرے سے تعلق رکھنے کے انداز کو بدل کر رکھ دیا ہے۔ یہ
+کمپیوٹر سائنس کی ایک شاخ ہے جو مشینوں کو ایسے کام انجام دینے کے قابل
+بناتی ہے جو عام طور پر انسانی ذہانت کے متقاضی ہوتے ہیں، جیسے سیکھنا، مسئلہ
+حل کرنا، فیصلے کرنا، زبان کو سمجھنا، اور بصری پہچان۔ حالیہ دہائیوں میں، AI
+مختلف شعبوں جیسے صحت، تعلیم، مالیات، اور تفریح میں ایک مرکزی
+ٹیکنالوجی بن چکی ہے۔
+
+| Word | Urdu Meaning | English Synonym(s) |
+| :--- | :--- | :--- |
+| Theme | موضوع | subject, topic, focus |
+| Transformative | انقلابی، تبدیلی لانے والا | revolutionary, changing, impactful |
+| Delves into | گہرائی سے جائزہ لینا | explores, investigates, examines |
+| Artificial Intelligence (AI) | مصنوعی ذہانت | machine intelligence, computer intelligence |
+| Reshaping | از سر نو تشکیل دینا | reforming, reorganizing, redesigning |
+
+--- Page 4 ---
+Sectors | شعبے | fields, industries, areas
+Enhancing | بہتر بنانا، اضافہ کرنا | improving, increasing, boosting
+Efficiency | کارکردگی، مؤثر یت | productivity, effectiveness, performance
+Possibilities | امکانات | opportunities, chances, options
+Consequences | نتائج، اثرات | results, outcomes, implications
+Pervasive | ہر طرف پھیلا ہوا، وسیع | widespread, extensive, prevalent
+Interactions | میل جول، روابط | communication, contact, connections
+Ethical | اخلاقی | moral, principled, righteous
+Bias | تعصب، جانبداری | prejudice, favoritism, partiality
+Accountability | جوابدہی | responsibility, answerability, liability
+Deploy | استعمال کرنا، تعینات کرنا | use, implement, apply
+Critically engage | تنقیدی انداز میں شامل ہونا | thoughtfully participate, analytically assess
+Implications | نتائج، مضمرات | effects, consequences, impact
+
+2. In healthcare, AI-powered systems assist doctors in diagnosing diseases, predicting patient outcomes, and even performing robotic surgeries. In education, AI-based learning platforms provide personalised lessons, adapt to students' needs, and offer automated doctors in assessments, making learning more effective. Financial institutions use AI for fraud detection, customer service chatbots, and automated trading, ensuring faster and more accurate transactions. The entertainment industry relies on AI for content recommendations, video editing, and even the creation of realistic digital characters.
+
+صحت کے شعبے میں، AI پر مبنی نظام ڈاکٹروں کو بیماریوں کی تشخیص، مریضوں کے نتائج کی پیشگوئی، اور روبوٹک سرجری میں مدد دیتے ہیں۔ تعلیم میں، AI پر مبنی لرننگ پلیٹ فارمز ذاتی نوعیت کے اسباق فراہم کرتے ہیں، طلبہ کی ضروریات کے مطابق خود کو ڈھالتے ہیں، اور خود کار جائزے فراہم کرتے ہیں، جس سے سیکھنے کا عمل مؤثر بنتا ہے۔ مالیاتی ادارے AI کو فراڈ کی شناخت، صارفین سے بات چیت کے چیٹ بوٹس، اور خود کار کاروبار کے لیے استعمال کرتے ہیں، جس سے تیز اور درست لین دین ممکن ہوتا ہے۔ تفریحی صنعت میں AI مواد کی سفارشات، ویڈیو ایڈیٹنگ، اور حقیقت کے قریب ڈیجیٹل کردار بنانے کے لیے استعمال ہوتا ہے۔
+
+Word | Urdu Meaning | English Synonym(s)
+Transformative force | تبدیلی لانے والی طاقت | revolutionary power, changing influence
+Redefined | نئے معنی دینا، دوبارہ تعریف کرنا | reshaped, reinterpreted, modified
+Perform | انجام دینا | execute, carry out, accomplish
+Typically | عام طور پر | usually, generally, commonly
+Human intelligence | انسانی ذہانت | cognitive ability, thinking power
+
+--- Page 5 ---
+Learning | سیکھنا | acquiring knowledge, studying
+Problem-solving | مسئلہ حل کرنا | resolving issues, troubleshooting
+Decision-making | فیصلہ سازی | judgement, choosing, selecting
+Language processing | زبان کی پروسیسنگ | linguistic understanding, communication analysis
+Visual recognition | بصری شناخت، تصویری پہچان | image detection, pattern recognition
+Recent decades | حالیہ دہائیاں | past few decades, recent years
+Central technology | مرکزی ٹیکنالوجی | core technology, main innovation
+Sectors | شعبے | fields, industries, domains
+Healthcare | صحت کا شعبہ | medical sector, health services
+Education | تعلیم | academic field, learning sector
+Finance | مالیات، مالی شعبہ | banking, financial services
+Entertainment | تفریح | media, amusement, recreation
+
+While-reading
+Q. How does AI assist diagnosing diseases and predicting patient outcomes?
+مطالعہ کے دوران سوال AI: بیماریوں کی تشخیص اور مریضوں کے نتائج کی پیشگوئی میں کس طرح مدد دیتا ہے؟
+Ans. AI helps doctors by analyzing medical data such as scans, lab results, and patient history. It can detect patterns that may indicate diseases like cancer at an early stage. AI can also predict how a patient might respond to treatment based on past data, helping improve recovery chances.
+جواب AI: ڈاکٹرز کی مدد کرتا ہے کہ وہ طبی معلومات جیسے اسکین، ٹیسٹ رپورٹس، اور مریض کی تاریخ کا تجزیہ کریں۔ یہ بیماریوں جیسے کینسر کی ابتدائی علامات کو پہچاننے کے لیے پیٹرن تلاش کرتا ہے۔ AI ماضی کے ڈیٹا کی بنیاد پر اندازہ لگا سکتا ہے کہ مریض علاج پر کیسا رد عمل دے گا، جس سے صحتیابی کے امکانات بہتر ہوتے ہیں۔
+
+3. Despite these advancements, the rapid integration of AI into daily life has raised important questions about its impact on society. It offers many benefits, but it also poses significant challenges related to human relationships and ethical considerations.
+اگر چہ یہ ترقیات نمایاں ہیں، لیکن AI کی روزمرہ زندگی میں تیزی سے شمولیت نے معاشرے پر اس کے اثرات سے متعلق اہم سوالات کو جنم دیا ہے۔ یہ بہت سے فوائد فراہم کرتا ہے، لیکن یہ انسانی تعلقات اور اخلاقی پہلوؤں سے متعلق سنگین چیلنجز بھی پیش کرتا ہے۔
+
+Word | Urdu Meaning | English Synonym(s)
+Advancements | ترقی، پیش رفت | progress, improvements, innovations
+Rapid | تیز، فوری | fast, quick, swift
+Integration | انضمام، شمولیت | inclusion, incorporation, combination
+
+--- Page 6 ---
+Raised | اٹھائے گئے، پیش کیے گئے | brought up, posed, presented
+Impact | اثر، نتیجہ | effect, influence, consequence
+Society | معاشرہ | community, social structure, population
+Benefits | فوائد | advantages, gains, positives
+Poses | پیدا کرتا ہے، پیش کرتا ہے | presents, creates, brings
+Significant | اہم، نمایاں | considerable, major, substantial
+Challenges | چیلنجز، مشکلات | difficulties, problems, obstacles
+Related to | سے متعلق، وابستہ | associated with, connected to
+Human relationships | انسانی تعلقات | personal connections, social bonds
+Ethical considerations | اخلاقی پہلو، اخلاقی سوچ بچار | moral concerns, value-based judgments
+
+4. AI's Influence on Society- AI has brought | AI کا معاشرے پر اثر - AI نے معاشرے میں حیرت انگیز بہتڑیاں لائی
+remarkable improvements to society, making | ہیں، روزمرہ کے کاموں کو تیز، درست، اور آسان بنایا ہے۔ صحت کے شعبے
+dailytasks faster, more accurate, and more | میں، AI پر مبنی تشخیصی آلات جیسے تصویری پہچان کے سافٹ ویئر کینسر جیسی
+convenient. In the healthcare sector, AI- | بیماریوں کو ابتدائی مرحلے میں شناخت کر کے مریضوں کے نتائج بہتر بناتے
+powered diagnostic tools, such as image | ہیں۔ تعلیم میں، ذہین تدریسی نظام ہر طالب علم کی رفتار کے مطابق اسباق کو
+recognition software, can identify diseases like | ڈھالتے ہیں، جس سے تعلیم کا تجربہ ذاتی نوعیت کا بن جاتا ہے۔ کاروبار میں
+cancer at an early stage, improving patient | AI عمل کو خود کار بنانے کے لیے استعمال ہوتا ہے، جیسے اسٹاک کا انتظام،
+outcomes. In education, intelligent tutoring | لین دین کی کارروائی، اور صارف کے ڈیٹا کا تجزیہ، جس سے انسانی غلطی کم
+systems adapt lessons to each student's | اور کارکردگی زیادہ ہوتی ہے۔
+learning pace, providing a more personalised |
+educational experience. Businesses use AI to |
+automate processes, such as managing |
+inventory, processing transactions, and |
+analysing customer data, reducing human error |
+and increasing efficiency. |
+
+Word | Urdu Meaning | English Synonym(s)
+Influence | اثر، اثر انداز ہونا | impact, effect, sway
+Remarkable | قابل ذکر، غیر معمولی | extraordinary, notable, exceptional
+Improvements | بہتڑیاں، اصلاحات | enhancements, developments, advancements
+Convenient | آسان، سہولت بخش | easy, comfortable, user-friendly
+Diagnostic tools | تشخیصی آلات | analysis tools, detection instruments
+Image recognition | تصویری شناخت کا سافٹ ویئر | visual detection program, facial ID software
+software | |
+Identify | شناخت کرنا | detect, recognize, find
+
+--- Page 7 ---
+Patient outcomes | مریض کے نتائج / علاج کے نتائج | recovery results, health consequences
+Intelligent tutoring systems | ذہین تدریسی نظام | smart learning platforms, adaptive teaching tools
+Adapt | مطابقت بنانا، ڈھالنا | adjust, modify, tailor
+Personalised | انفرادی، ذاتی نوعیت کا | customized, tailored, individualized
+Educational experience | تعلیمی تجربہ | learning process, academic journey
+Automate | خودکار بنانا | mechanize, computerize, program
+Processes | عمل، طریقہ کار | operations, procedures, workflows
+Managing inventory | سامان کا نظم و نسق | stock control, supply management
+Processing transactions | لین دین کی کارروائی | handling payments, completing deals
+Analysing customer data | صارف کا ڈیٹا جانچنا | evaluating user information, interpreting client data
+Human error | انسانی غلطی | mistake, oversight
+Efficiency | مؤثرت، کارکردگی | productivity, effectiveness, performance
+
+5. However, the widespread use of AI also presents significant challenges. One of the most pressing concerns is job displacement. As AI systems become capable of performing repetitive or even skilled tasks, many, jobs are at risk of being automated. For example, self-checkout systems in supermarkets can replace cashiers, and automated customer support chatbots can replace human agents. In manufacturing, robots can perform assembly tasks faster and more accurately than human workers. | تاہم، AI کا وسیع استعمال سنگین چیلنجز بھی پیش کرتا ہے۔ ان میں سب سے اہم مسئلہ روزگار کی کمی ہے۔ جیسے جیسے AI نظام دہرائے جانے والے یا ہنر مندانہ کاموں کو انجام دینے کے قابل ہو رہے ہیں، کئی نوکریاں ختم ہونے کے خطرے سے دوچار ہیں۔ مثال کے طور پر، سپر مارکیٹ میں خود کار چیک آؤٹ سسٹمز کیشیرز کی جگہ لے سکتے ہیں، اور خود کار چیٹ بوٹس صارفین کی خدمت کے عملے کی جگہ لے سکتے ہیں۔ مینوفیکچرنگ میں، روبوٹس اسمبلی کے کام انسانوں سے زیادہ تیز اور درست طریقے سے انجام دے سکتے ہیں۔
+
+Word | Urdu Meaning | English Synonym(s)
+Widespread | وسیع پیمانے پر، ہر طرف پھیلا ہوا | extensive, prevalent, common
+Presents | پیش کرتا ہے، ظاہر کرتا ہے | offers, introduces, shows
+Significant | اہم، نمایاں | major, considerable, notable
+Challenges | چیلنجز، مشکلات | problems, obstacles, difficulties
+Pressing | فوری، اہم ترین | urgent, critical, serious
+Concern | تشویش، مسئلہ | worry, issue, problem
+Job displacement | روزگار کا خاتمہ، نوکری کا چھن جانا | employment loss, job loss,
+
+--- Page 8 ---
+replacement
+Capable of | اہل، قابل | able to, competent to
+Repetitive | بار بار دہرایا جانے والا | recurring, repeated, routine
+Skilled tasks | مہارت طلب کام | expert tasks, specialized jobs
+At risk | خطرے میں | endangered, vulnerable
+Automated | خودکار، مشینی | mechanized, computerized, robot-controlled
+Self-checkout systems | خودکار چیک آؤٹ سسٹمز | automated cashier systems, machine-based checkout
+Replace | بدل دینا، تبدیل کرنا | substitute, take the place of
+Cashiers | کیشیئر، رقم لینے والا | checkout clerks, sales assistants
+Automated customer support chatbots | خودکار صارف معاون چیٹ بوٹس | virtual assistants, AI service agents
+Manufacturing | صنعت کاری، کارخانہ سازی | production, industrial work
+Assembly tasks | جوڑنے یا اکٹھا کرنے کے کام | construction tasks, fabrication steps
+Accurately | درستگی سے، صحیح طور پر | precisely, correctly, exactly
+
+While-reading
+Q. How can AI contribute to job displacement in supermarkets?
+مطالعہ کے دوران سوال: سپر مارکیٹ میں AI کس طرح نوکریوں کے خاتمے کا باعث بن سکتا ہے؟
+Ans. AI can replace human workers by automating tasks such as billing and customer service. For example, self-checkout systems powered by AI reduce the need for cashiers, which may lead to fewer job opportunities for people.
+جواب AI: انسانوں کی جگہ لے سکتا ہے کیونکہ یہ بلنگ اور کسٹمر سروس جیسے کام خودکار طریقے سے انجام دیتا ہے۔ مثال کے طور پر، AI سے چلنے والے سیلف چیک آؤٹ سسٹم کی وجہ سے کیشیئرز کی ضرورت کم ہو جاتی ہے، جس سے لوگوں کے لیے ملازمتوں کے مواقع کم ہو سکتے ہیں۔
+
+6. This shift towards automation means that workers in affected industries must adapt by acquiring new skills. Governments and educational institutions must focus on re-skilling and up-skilling the workforce, ensuring that individuals are prepared for a technology-driven future. Furthermore, society must develop strategies to support those who lose their jobs due to automation, ensuring that technological progress benefits everyone.
+خودکاری کی اس تبدیلی کا مطلب ہے کہ متاثرہ صنعتوں کے کارکنوں کو نئی مہارتیں سیکھنی ہوں گی۔ حکومتوں اور تعلیمی اداروں کو دوبارہ تربیت اور نئی مہارتوں پر توجہ دینی چاہیے تاکہ افراد کو ٹیکنالوجی سے چلنے والے مستقبل کے لیے تیار کیا جاسکے۔ مزید یہ کہ معاشرے کو ان افراد کی مدد کے لیے حکمت عملیاں وضع کرنی چاہئیں جو خودکاری کی وجہ سے اپنی ملازمتوں سے ہاتھ دھو بیٹھتے ہیں تاکہ ترقی کا فائدہ سب کو ملے۔
+
+--- Page 9 ---
+| Word | Urdu Meaning | English Synonym(s) |
+| :--- | :--- | :--- |
+| Shift | تبدیلی، رجحان کی تبدیلی | change, transition, movement |
+| Automation | خودکاری، خودکار نظام | mechanization, computerization |
+| Affected industries | متاثرہ صنعتیں | impacted sectors, influenced fields |
+| Adapt | ڈھلنا، موافق بننا | adjust, accommodate, conform |
+| Acquiring | حاصل کرنا | gaining, attaining, securing |
+| Re-skilling | دوبارہ مہارت حاصل کرنا | retraining, skill renewal |
+| Up-skilling | موجودہ مہارتوں میں اضافہ | skill enhancement, advanced training |
+| Workforce | افرادی قوت، محنت کش طبقہ | labor force, employees, workers |
+| Ensuring | یقینی بنانا | making sure, guaranteeing |
+| Prepared | تیار، آمادہ | ready, equipped, trained |
+| Technology-driven future | ٹیکنالوجی پر مبنی مستقبل | digital future, innovation-led future |
+| Furthermore | مزید برآں، اس کے علاوہ | in addition, moreover |
+| Develop | ترقی دینا، بنانا | create, formulate, establish |
+| Strategies | حکمت عملیاں | plans, approaches, methods |
+| Support | سہارا دینا، مدد کرنا | assist, help, aid |
+| Due to | کی وجہ سے | because of, owing to |
+| Technological progress | تکنیکی ترقی | scientific advancement, innovation |
+| Benefits everyone | سب کے لیے فائدہ مند | inclusive gains, advantages for all |
+
+7. AI and Human Relationships -Artificial Intelligence has transformed how people communicate and interact. Social media platforms like Facebook, Instagram, and TikTok use AI algorithms to personalise content, showing users posts and videos that match their interests. This helps people connect with others who share their hobbies and beliefs. Messaging apps and virtual assistants, such as Siri, Google Assistant, and Alexa, make communication faster and more convenient.
+
+AI اور انسانی تعلقات - مصنوعی ذہانت نے لوگوں کے آپس میں رابطے اور بات چیت کے طریقے کو تبدیل کر دیا ہے۔ سوشل میڈیا پلیٹ فارمز جیسے فیس بک، انسٹاگرام، اور ٹک ٹاک AI الگورتھمز استعمال کرتے ہیں تاکہ صارفین کو ان کی دلچسپی سے ہم آہنگ مواد دکھایا جاسکے۔ اس سے لوگ ان افراد سے جڑ سکتے ہیں جو اُن کی دلچسپیوں اور خیالات کے حامل ہوں۔ میسجنگ ایپس اور ورچوئل اسسٹنٹس جیسے سری، گوگل اسسٹنٹ، اور الیکسا رابطے کو تیز اور آسان بناتے ہیں۔
+
+--- Page 10 ---
+| Word | Urdu Meaning | English Synonym(s) |
+| :--- | :--- | :--- |
+| Transformed | تبدیل کر دیا، بدل دیا | changed, revolutionized, reshaped |
+| Communicate | بات چیت کرنا، رابطہ کرنا | converse, interact, connect |
+| Interact | میل جول کرنا، برتاؤ کرنا | engage, relate, communicate |
+| Platforms | پلیٹ فارمز، آن لائن ذرائع | networks, services, digital spaces |
+| Algorithms | الگورتھمز، کمپیوٹر ہدایات | formulas, procedures, computing instructions |
+| Personalise | ذاتی بنانا، مخصوص بنانا | customize, tailor, adapt |
+| Content | مواد، مشمولات | information, media, data |
+| Interests | دلچسپیاں | hobbies, preferences, passions |
+| Connect | جڑنا، رابطہ قائم کرنا | link, bond, associate |
+| Share | بانٹنا، شریک کرنا | express, communicate, exchange |
+| Beliefs | عقائد، نظریات | views, opinions, faiths |
+| Messaging apps | پیغام رسانی کی ایپس | chat apps, communication tools |
+| Virtual assistants | ورچوئل اسسٹنٹس، ڈیجیٹل مددگار | AI helpers, smart assistants |
+| Convenient | آسان، سہل | easy, comfortable, user-friendly |
+
+8. However, while AI-powered communication tools make it easier to stay connected, they also risk reducing the quality of human relationships. Excessive reliance on digital communication can lead to a decline in face-to-face interactions. Young people, in particular, may spend more time interacting with their devices than with their family and friends, resulting in social isolation.
+تاہم، اگرچہ AI پر مبنی رابطے کے آلات جڑے رہنے کو آسان بناتے ہیں، لیکن یہ انسانی تعلقات کے معیار کو کم کرنے کا خطرہ بھی رکھتے ہیں۔ ڈیجیٹل رابطے پر حد سے زیادہ انحصار بالمشافہ ملاقاتوں میں کمی کا باعث بن سکتا ہے۔ خاص طور پر نوجوان اپنے خاندان اور دوستوں کے بجائے اپنے آلات کے ساتھ زیادہ وقت گزارتے ہیں، جس سے سماجی تنہائی پیدا ہو سکتی ہے۔
+
+| Word | Urdu Meaning | English Synonym(s) |
+| :--- | :--- | :--- |
+| Communication tools | رابطے کے آلات، مواصلاتی ذرائع | messaging tools, devices for communication |
+| Stay connected | جڑے رہنا، رابطے میں رہنا | keep in touch, maintain contact |
+| Excessive | حد سے زیادہ، بہت زیادہ | too much, extreme, overdone |
+| Reliance | انحصار، بھروسا | dependence, trust, reliance |
+| Digital communication | ڈیجیٹل رابطہ، آن لائن بات چیت | online communication, virtual interaction |
+| Decline | کمی، زوال | decrease, reduction, drop |
+
+--- Page 11 ---
+Face-to-face
+interactions
+روبرو بات چیت، سامنا گفتگو
+in-person meetings, direct conversations
+In particular
+خاص طور پر
+especially, notably
+Interacting
+بات چیت کرنا، میل جول کرنا
+communicating, engaging
+Resulting in
+نتیجے میں
+leading to, causing
+Social isolation
+سماجی تنہائی
+loneliness, lack of social contact
+
+While-reading
+Q. How do Al-powered communication tools help people stay connected?
+مطالعہ کے دوران سوال AI پر مبنی رابطے کے آلات لوگوں کو جڑے رہنے میں کس طرح مدد دیتے ہیں؟
+Ans. Al-powered tools like messaging apps and virtual assistants make communication
+faster and more convenient. Social media platforms use Al to show users content
+that matches their interests, helping them connect with others who share similar
+hobbies or views.
+جواب AI: سے چلنے والے ٹولز جیسے میسجنگ ایپس اور ورچوئل اسسٹنٹس بات چیت کو تیز اور آسان بناتے ہیں۔ سوشل میڈیا پلیٹ
+فارمز AI کا استعمال کر کے صارفین کو ان کی دلچسپی سے متعلق مواد دکھاتے ہیں، جس سے وہ ہم خیال افراد سے جڑ سکتے ہیں۔
+
+9. Moreover, Al has enabled the creation of
+virtual companions and chatbots, which can
+simulate human conversation. For instance,
+Replika is an Al-powered chatbot designed to
+provide emotional support and companionship.
+Although these systems can be helpful, they
+lack genuine emotions and understanding.
+Overreliance on Al for social interactions can
+reduce empathy and emotional intelligence
+among users, making them more comfortable
+interacting with machines than with real
+people.
+مزید برآں، AI نے ورچوئل ساتھیوں اور چیٹ بوٹس کو تخلیق کرنے کے
+قابل بنا دیا ہے جو انسانی گفتگو کی نقل کر سکتے ہیں۔ مثال کے طور پر،
+Replika ایک AI پر مبنی چیٹ بوٹ ہے جو جذباتی سہارا اور دوستی
+فراہم کرنے کے لیے ڈیزائن کیا گیا ہے۔ اگرچہ یہ نظام مددگار ہو سکتے ہیں،
+لیکن ان میں اصل جذبات اور سمجھ بوجھ کی کمی ہوتی ہے۔ سماجی تعلقات کے
+لیے AI پر بہت زیادہ انحصار کرنے سے ہمدردی اور جذباتی ذہانت کم ہو سکتی
+ہے، اور صارفین مشینوں سے بات کرنے میں انسانوں سے زیادہ آسانی
+محسوس کر سکتے ہیں۔
+
+Word
+Urdu Meaning
+English Synonym(s)
+Enabled
+قابل بنایا، ممکن بنایا
+allowed, empowered, facilitated
+Virtual companions
+ورچوئل ساتھی، مصنوعی دوست
+digital friends, Al partners
+Chatbots
+چیٹ بوٹس، خود کار بات چیت کرنے والے سسٹمز
+Al messengers, virtual assistants
+Simulate
+نقل کرنا، مشابہ بنانا
+imitate, mimic, replicate
+Conversation
+گفتگو، بات چیت
+dialogue, discussion, talk
+Instance
+مثال، صورت
+example, case, occurrence
+Emotional support
+جذباتی سہارا
+mental comfort, psychological help
+
+studyplusplus.com
+
+--- Page 12 ---
+Companionship | رفاقت، ساتھ | friendship, fellowship
+Although | اگرچہ، باوجودیکہ | even though, though
+Genuine | اصلی، حقیقی | real, authentic, true
+Emotions | جذبات | feelings, sentiments
+Understanding | سمجھ، فہم | comprehension, awareness
+Overreliance | حد سے زیادہ انحصار | excessive dependence, overdependence
+Social interactions | سماجی روابط | interpersonal communication, social contact
+Empathy | ہمدردی، دوسروں کا احساس | compassion, understanding others
+Emotional intelligence | جذباتی ذہانت | emotional awareness, interpersonal skills
+Comfortable | آسانی محسوس کرنا | at ease, relaxed
+
+10. Ethical Considerations in AI - AI systems often require large amounts of data to function effectively. For example, facial recognition systems used in public spaces can identify individuals by analysing their facial features. This technology can be useful for security, but it also raises serious privacy concerns. Individuals may be monitored without their consent, and their data may be stored, shared, or misused.
+AI میں اخلاقی پہلوؤں پر غور - نظام کو مؤثر طریقے سے کام کرنے کے لیے بڑی مقدار میں ڈیٹا درکار ہوتا ہے۔ مثال کے طور پر، عوامی مقامات پر استعمال ہونے والے چہرے کی پہچان کے نظام افراد کی شناخت ان کے چہرے کی خصوصیات کا تجزیہ کر کے کرتے ہیں۔ یہ ٹیکنالوجی سیکیورٹی کے لیے مفید ہو سکتی ہے، لیکن یہ سنجیدہ رازداری کے مسائل بھی پیدا کرتی ہے۔ افراد کو اُن کی اجازت کے بغیر مانیٹر کیا جا سکتا ہے، اور ان کا ڈیٹا محفوظ، شیئر یا غلط استعمال ہو سکتا ہے۔
+
+Word | Urdu Meaning | English Synonym(s)
+Ethical considerations | اخلاقی پہلو، اخلاقی غور و فکر | moral concerns, value judgments
+Require | ضرورت ہونا، تقاضا کرنا | need, demand, necessitate
+Effectively | مؤثر طریقے سے | efficiently, successfully, productively
+Facial recognition systems | چہرہ شناخت کرنے والے نظام | face detection technology, biometric identification
+Public spaces | عوامی مقامات | open areas, shared locations
+Identify | شناخت کرنا | recognize, detect, determine
+Analysing | تجزیہ کرنا | examining, evaluating, assessing
+Features | خصوصیات، خدوخال | characteristics, traits, attributes
+Security | تحفظ، سیکیورٹی | safety, protection, defense
+
+studyplusplus.com
+
+--- Page 13 ---
+Raises concerns | خدشات پیدا کرنا | brings up issues, causes worries
+Privacy | رازداری | confidentiality, secrecy
+Monitored | نگرانی کرنا | observed, watched, tracked
+Consent | رضامندی، اجازت | permission, approval, agreement
+Stored | محفوظ کرنا، ذخیرہ کرنا | saved, kept, archived
+Shared | بانٹا گیا، شریک کیا گیا | distributed, disclosed, revealed
+Misused | غلط استعمال کیا گیا | abused, exploited, mishandled
+
+11. AI systems learn from data, and if the data used to train them contains biases, the systems can inherit those biases. For instance, an AI recruitment tool may favour male candidates over female candidates if it is trained on historical data reflecting gender bias in hiring practices. Similarly, facial recognition systems may perform better on certain racial groups than others, leading to unfair treatment in security and law enforcement.
+AI نظام ڈیٹا سے سیکھتے ہیں، اور اگر انہیں جو ڈیٹا سکھایا جائے اُس میں تعصب ہو تو یہ نظام بھی وہی تعصب اپنا سکتے ہیں۔ مثال کے طور پر، ایک AI بھرتی کا آلہ مرد اُمیدواروں کو خواتین پر ترجیح دے سکتا ہے اگر وہ ایسے تاریخی ڈیٹا پر تربیت یافتہ ہو جو ملازمتوں میں صنفی تعصب کو ظاہر کرے۔ اسی طرح، چہرے کی پہچان کے نظام کچھ نسلوں پر بہتر کام کرتے ہیں اور دیگر پر کم، جس سے قانون اور سیکیورٹی کے نظام میں نا انصافی ہو سکتی ہے۔
+
+Word | Urdu Meaning | English Synonym(s)
+Learn from data | ڈیٹا سے سیکھنا | train on data, acquire information
+Biases | تعصبات، جانبداری | prejudices, unfair preferences
+Inherit | وراثت میں ملنا، حاصل کرنا | adopt, receive, acquire
+Recruitment tool | بھرتی کا آلہ، ملازمت کیلئے استعمال ہونے والا نظام | hiring tool, selection software
+Favour | ترجیح دینا، حمایت کرنا | prefer, support, prioritize
+Candidates | اُمیدوار | applicants, job seekers
+Historical data | تاریخی ڈیٹا | past records, archived information
+Reflecting | ظاہر کرنا، عکاسی کرنا | showing, indicating, representing
+Gender bias | صنفی تعصب | sexism, discrimination based on gender
+Hiring practices | بھرتی کے طریقے | employment procedures, recruitment methods
+Facial recognition systems | چہرہ شناخت کرنے والے نظام | face ID technology, biometric systems
+Perform better | بہتر کارکردگی دکھانا | function more effectively, achieve better results
+
+--- Page 14 ---
+Certain racial groups | مخصوص نسلی گروہ | specific ethnic communities
+Unfair treatment | غیر منصفانہ سلوک | discrimination, unjust behavior
+Security and law enforcement | سیکیورٹی اور قانون نافذ کرنے والے ادارے | police, public safety agencies
+
+12. When an AI system makes a harmful decision, determining who is responsible can be challenging. For example, if an autonomous vehicle causes an accident, is the manufacturer of the vehicle responsible? Is the developer of the AI software at fault? Or is the user accountable? Without clear guidelines, it can be difficult to ensure that justice is served in such cases.
+جب AI نظام کسی نقصان دہ فیصلے کا باعث بنتا ہے، تو ذمہ داری کا تعین کرنا مشکل ہو سکتا ہے۔ مثال کے طور پر، اگر ایک خودکار گاڑی کسی حادثے کا باعث بنتی ہے، تو کیا گاڑی بنانے والی کمپنی ذمہ دار ہے؟ یا AI سافٹ ویئر بنانے والا؟ یا صارف؟ واضح رہنما اصولوں کے بغیر، ایسے معاملات میں انصاف کی فراہمی مشکل ہو سکتی ہے۔
+
+| Word | Urdu Meaning | English Synonym(s) |
+| :--- | :--- | :--- |
+| Harmful | نقصان دہ | damaging, dangerous, injurious |
+| Decision | فیصلہ | judgment, conclusion, resolution |
+| Determining | تعین کرنا، معلوم کرنا | establishing, identifying, figuring out |
+| Responsible | ذمہ دار | accountable, answerable, liable |
+| Challenging | مشکل، پیچیدہ | difficult, demanding, problematic |
+| Autonomous vehicle | خودکار گاڑی | self-driving car, driverless vehicle |
+| Accident | حادثہ | crash, collision, mishap |
+| Manufacturer | تیار کنندہ، سازندہ | producer, maker, builder |
+| Developer | تیار کنندہ، تخلیق کار | programmer, creator, engineer |
+| At fault | قصور وار، ذمہ دار | to blame, culpable, guilty |
+| Accountable | جواب دہ، ذمہ دار | responsible, liable, answerable |
+| Guidelines | ہدایات، رہنما اصول | rules, instructions, protocols |
+| Justice | انصاف | fairness, lawfulness, equity |
+| Served | فراہم کیا گیا، نافذ کیا گیا | delivered, ensured, implemented |
+
+13. AI can be used to create fake or misleading content, such as deep fake videos, which can manipulate public opinion or damage an individual's reputation. Social media platforms use AI to detect and remove such content, but the technology is not always effective.
+AI جعلی یا گمراہ کن مواد بنانے کے لیے بھی استعمال ہو سکتا ہے، جیسے deepfake ویڈیوز، جو عوامی رائے کو متاثر کر سکتی ہیں یا کسی فرد کی شہرت کو نقصان پہنچا سکتی ہیں۔ سوشل میڈیا پلیٹ فارم AI استعمال کرتے ہیں تاکہ ایسے مواد کو شناخت کر کے ہٹایا جا سکے، لیکن یہ ٹیکنالوجی ہمیشہ مؤثر نہیں ہوتی۔
+
+--- Page 15 ---
+| Word | Urdu Meaning | English Synonym(s) |
+| :--- | :--- | :--- |
+| Fake | جعلی، نقلی | false, counterfeit, bogus |
+| Misleading | گمراہ کن، دھوکہ دینے والا | deceptive, confusing, inaccurate |
+| Content | مواد، مشمولات | information, material, data |
+| Deep fake videos | جعلی ویڈیوز جو AI سے بنائی گئی ہوں | manipulated videos, AI-generated fake videos |
+| Manipulate | چالاکی سے قابو پانا، بگاڑنا | control, distort, influence |
+| Public opinion | عوامی رائے | societal view, collective judgment |
+| Reputation | شہرت، ساکھ | standing, image, status |
+| Detect | شناخت کرنا، تلاش کرنا | identify, discover, spot |
+| Remove | ہٹانا، ختم کرنا | delete, eliminate, erase |
+| Not always effective | ہمیشہ مؤثر نہیں | sometimes fails, inconsistent in success |
+
+14. The Need for Responsible Use of AI - To maximise the benefits of AI while minimising its risks, it is essential to promote responsible use. Governments, organisations, and individuals must work together to establish ethical guidelines for the design, development, and deployment of AI systems. These guidelines should focus on: Transparency: AI systems should be designed in a way that allows users to understand how they work and how they make decisions.
+Fairness: AI systems should be trained on diverse and unbiased data to ensure fair treatment for all individuals.
+Privacy Protection: AI developers must ensure that user data is securely stored and processed only with user consent.
+Accountability: Clear rules should define who is responsible for the actions of an AI system.
+Continuous Monitoring: AI systems should be regularly tested and updated to ensure they operate ethically and efficiently.
+
+AI کے ذمہ دار استعمال کی ضرورت - AI کے فوائد کو زیادہ سے زیادہ کرنے اور خطرات کو کم کرنے کے لیے اس کے ذمہ دار استعمال کو فروغ دینا ضروری ہے۔ حکومتوں، تنظیموں، اور افراد کو مل کر AI نظام کے ڈیزائن، ترقی اور استعمال کے لیے اخلاقی اصول قائم کرنے چاہئیں۔ ان اصولوں پر توجہ دی جائے:
+شفافیت AI: نظام اس انداز میں بنائے جائیں کہ صارفین یہ سمجھ سکیں کہ یہ کیسے کام کرتے ہیں اور فیصلے کیسے کرتے ہیں۔
+انصاف AI: نظام متنوع اور غیر جانبدار ڈیٹا پر تربیت یافتہ ہوں تاکہ تمام افراد کے ساتھ منصفانہ سلوک ہو سکے۔
+رازداری کا تحفظ AI: ڈیولپرز کو یہ یقینی بنانا چاہیے کہ صارف کا ڈیٹا محفوظ طریقے سے رکھا جائے اور صرف صارف کی رضامندی سے استعمال ہو۔
+ذمہ داری: واضح اصول طے کریں کہ AI نظام کے کسی عمل کی ذمہ داری کس پر ہوگی۔
+مسلسل نگرانی AI: نظام کی باقاعدہ جانچ اور اپ ڈیٹس ضروری ہیں تاکہ یہ اخلاقی اور مؤثر طریقے سے کام کرتے رہیں۔
+
+| Word | Urdu Meaning | English Synonym(s) |
+| :--- | :--- | :--- |
+| Maximise | زیادہ سے زیادہ کرنا، بڑھانا | increase, enhance, boost |
+| Minimising | کم سے کم کرنا، گھٹانا | reduce, lessen, decrease |
+
+--- Page 16 ---
+Promote | فروغ دینا، ترویج کرنا | support, encourage, advance
+Responsible use | ذمہ دارانہ استعمال | ethical application, accountable usage
+Establish | قائم کرنا، ترتیب دینا | create, set up, implement
+Ethical guidelines | اخلاقی اصول و ضوابط | moral standards, code of ethics
+Design | ڈیزائن کرنا، ترتیب دینا | plan, develop, structure
+Deployment | نفاذ، تعیناتی | implementation, use, application
+Transparency | شفافیت، کھلاپن | openness, clarity, visibility
+Understand | سمجھنا | comprehend, grasp, perceive
+Fairness | انصاف، برابری | equity, impartiality, justice
+Diverse | متنوع، مختلف | varied, mixed, assorted
+Unbiased | غیر جانبدار، منصفانہ | neutral, fair, impartial
+Privacy Protection | رازداری کا تحفظ | data security, confidentiality
+Stored | محفوظ کیا گیا | saved, kept, archived
+Processed | عمل میں لایا گیا، پروسیس کیا گیا | handled, managed, treated
+Consent | اجازت، رضامندی | permission, approval
+Accountability | جواب دہی، ذمہ داری | responsibility, liability
+Continuous Monitoring | مسلسل نگرانی | ongoing supervision, regular checking
+Operate ethically | اخلاقی طور پر کام کرنا | function responsibly, act morally
+
+15. By following these principles, society can harness the power of AI for good while avoiding its potential harms. As technology continues to advance, a commitment to ethical AI development is essential for ensuring that it serves humanity responsibly.
+ان اصولوں پر عمل کر کے، معاشرہ AI کی طاقت کو بھلائی کے لیے استعمال کر سکتا ہے اور اس کے ممکنہ نقصانات سے بچ سکتا ہے۔ جیسے جیسے ٹیکنالوجی ترقی کرتی ہے، اخلاقی AI کی ترقی کے لیے عزم ضروری ہے تاکہ یہ انسانیت کی خدمت ذمہ داری کے ساتھ کر سکے۔
+
+Word | Urdu Meaning | English Synonym(s)
+Principles | اصول، قواعد | rules, values, standards
+Harness | قابو پانا، مؤثر طریقے سے استعمال کرنا | utilize, control, apply
+Potential harms | ممکنہ نقصانات | possible dangers, risks
+Advance | ترقی کرنا، آگے بڑھنا | progress, develop, evolve
+Commitment | عزم، پختہ ارادہ | dedication, resolve, obligation
+
+--- Page 17 ---
+Ethical development | اخلاقی ترقی، اصولوں پر مبنی ترقی | moral progress, value-based growth
+Ensuring | یقینی بنانا | making sure, guaranteeing, securing
+Serve humanity | انسانیت کی خدمت کرنا | benefit people, support society
+Responsibly | ذمہ داری سے، سنجیدگی سے | ethically, sensibly, with accountability
+
+Glossary
+English Word | English Meaning | Urdu Meaning
+Assembly | Gathering | اسمبلی، جمع ہونے کا عمل
+Automate | Mechanize | خود کار بنانا
+Companionship | Friendship | دوستی، ساتھ
+Displacement | Removal | بے دخلی، جگہ سے ہٹانا
+Excessive | Extreme | حد سے زیادہ، ضرورت سے زیادہ
+Interaction | Communication | باہمی رابطہ، میل جول
+Isolation | Separation | تنہائی، الگ تھلگ ہونا
+Reliance | Dependence | انحصار، بھروسا
+Transform | Change | تبدیل کرنا، بدل دینا
+
+SOLVED EXERCISE
+Reading and Critical Thinking
+A. Answer the following questions.
+1. Can AI replicate true human creativity? What aspects of creativity might AI struggle with?
+کیا AI حقیقی انسانی تخلیقی صلاحیتوں کی نقل کر سکتا ہے؟ کن پہلوؤں میں AI کو مشکل پیش آسکتی ہے؟
+Ans. AI can mimic patterns of human creativity, but it lacks emotional depth, intuition, and personal experiences that fuel genuine creativity. It struggles with abstract thinking, originality, and emotional expression.
+جواب AI: انسانی تخلیقی انداز کی نقل کر سکتا ہے، لیکن یہ جذباتی گہرائی، وجدان اور ذاتی تجربات سے محروم ہوتا ہے جو اصل تخلیق کا باعث بنتے ہیں۔ اسے تجریدی سوچ، انفرادیت اور جذبات کے اظہار میں مشکل ہوتی ہے۔
+2. How can society balance AI-driven job loss with new job opportunities? What new jobs might AI create?
+معاشرہ AI سے پیدا ہونے والی بے روزگاری کو نئے روزگار کے مواقع کے ساتھ کیسے متوازن بنا سکتا ہے؟ AI کون سی نئی ملازمتیں پیدا کر سکتا ہے؟
+Ans. Society can invest in reskilling and education to prepare workers for new roles. AI may create jobs in programming, AI system management, data analysis, cybersecurity, and AI ethics regulation.
+
+--- Page 18 ---
+جواب: معاشرہ لوگوں کو نئی مہارتیں سکھا کر اور تعلیم پر زور دے کر ان کی تیاری کر سکتا ہے۔ AI پروگرامنگ، ڈیٹا تجزیہ، سائبر سکیورٹی
+اور اخلاقی ضابطہ کاری جیسے شعبوں میں نئی ملازمتیں پیدا کر سکتا ہے۔
+
+3. How might AI affect human emotions and social interactions? Can it improve or harm our well-being?
+AI انسانی جذبات اور سماجی روابط کو کیسے متاثر کر سکتا ہے؟ کیا یہ ہماری فلاح و بہبود میں بہتری لا سکتا ہے یا نقصان پہنچا سکتا ہے؟
+Ans. AI can both improve and harm well-being. While it enhances connectivity and access to help, overreliance may reduce face-to-face interactions, leading to emotional disconnect and loneliness.
+جواب: فلاح و بہبود میں بہتری بھی لا سکتا ہے اور نقصان بھی دے سکتا ہے۔ اگر چہ یہ رابطے کو آسان بناتا ہے، لیکن حد سے زیادہ انحصار انسانوں کے
+درمیان جذباتی تعلق کو کم کر کے تنہائی کا باعث بن سکتا ہے۔
+
+4. What ethical guidelines should govern AI use? Who is responsible for ensuring these standards?
+AI کے استعمال کو کن اخلاقی اصولوں کے تحت ہونا چاہیے؟ ان اصولوں کو نافذ کرنے کی ذمہ داری کس کی ہے؟
+Ans. Guidelines should ensure fairness, transparency, accountability, and data privacy. Governments, tech companies, and developers share responsibility for enforcing these ethical standards.
+جواب: اصولوں میں انصاف، شفافیت، جواب دہی اور ڈیٹا کی رازداری شامل ہونی چاہیے۔ حکومتیں، ٹیکنالوجی کمپنیاں اور ڈویلپرز ان اصولوں کو نافذ کرنے
+کے ذمہ دار ہیں۔
+
+5. Can AI replace human teachers? What limitations does AI have in education?
+کیا AI انسانی اساتذہ کی جگہ لے سکتا ہے؟ تعلیم کے شعبے میں AI کی کیا حدود ہیں؟
+Ans. AI can assist but not fully replace human teachers. It lacks empathy, emotional intelligence, and the ability to motivate and mentor students like humans can.
+جواب: AI مدد فراہم کر سکتا ہے مگر مکمل طور پر اساتذہ کا متبادل نہیں بن سکتا۔ اس میں ہمدردی، جذباتی فہم، اور طلبہ کی رہنمائی اور حوصلہ افزائی کی
+صلاحیت موجود نہیں ہے۔
+
+6. What might be some long-term consequences if AI continues to replace human workers in various sectors? How should society address these challenges?
+اگر AI مختلف شعبوں میں انسانی ملازمین کی جگہ لیتا رہا تو اس کے طویل مدتی نتائج کیا ہو سکتے ہیں؟ معاشرہ ان چیلنجز سے کیسے نمٹے؟
+Ans. Long-term consequences may include increased unemployment, inequality, and social unrest. Society should focus on job creation, lifelong learning, and social safety nets to manage the shift.
+جواب: طویل مدتی نتائج میں بے روزگاری، عدم مساوات، اور معاشرتی بے چینی شامل ہو سکتی ہے۔ معاشرے کو روزگار کے نئے مواقع پیدا کرنے، تعلیم کو
+جاری رکھنے، اور فلاحی نظام مضبوط کرنے کی ضرورت ہے۔
+
+7. What are the long-term effects of AI on society? Will humans and AI coexist or will AI surpass human capabilities?
+معاشرے پر AI کے طویل مدتی اثرات کیا ہوں گے؟ کیا انسان اور AI ساتھ رہیں گے یا AI انسانوں کی صلاحیتوں سے بڑھ جائے گا؟
+
+--- Page 19 ---
+Ans. AI will likely coexist with humans but may surpass them in specific tasks. The long-term
+impact depends on how responsibly AI is developed and integrated into society.
+جواب : غالب امکان ہے کہ AI انسانوں کے ساتھ رہے گا، لیکن کچھ کاموں میں انسانوں سے آگے نکل سکتا ہے۔ طویل مدتی اثرات کا انحصار اس بات پر
+ہے کہ AI کو کتنی ذمہ داری سے تیار اور نافذ کیا جاتا ہے۔
+8. What will be the impact of AI on human relationships? Can AI truly understand
+emotions?
+Ans. AI may change how people interact but cannot fully understand human emotions. It can
+simulate responses, but genuine empathy and emotional understanding remain unique to
+humans.
+انسانی تعلقات پر AI کا کیا اثر ہوگا؟ کیا AI واقعی انسانی جذبات کو سمجھ سکتا ہے؟
+جواب AI لوگوں کے میل جول کے طریقے کو بدل سکتا ہے، مگر وہ مکمل طور پر انسانی جذبات کو نہیں سمجھ سکتا۔ یہ رد عمل کی نقل تو کر سکتا ہے، لیکن اصلی
+ہمدردی اور جذباتی فہم صرف انسانوں کے پاس ہوتی ہے۔
+B. Choose the correct option for each question.
+1. What is one of the main concerns associated with the widespread use of AI?
+a. improved job security b. job displacement✓
+c. increased social isolation d. reduced healthcare costs
+2. Which of the following is an example of AI being used in healthcare?
+a. automated car driving b. personalised learning platforms
+c. AI-powered diagnostic tools like IBM's Watson for Health✓
+d. social media content recommendations
+3. How does AI benefit the education sector?
+a. by replacing teachers entirely
+b. by providing personalised lessons and automated assessments✓
+c. by creating virtual classmates
+d. by limiting student-teacher interactions
+4. In what way does AI enhance the financial industry?
+a. by replacing all human workers
+b. through fraud detection, customer service chatbots, and automated trading✓
+c. by making transactions slower and less accurate
+d. by reducing the need for data analysis
+5. What is a potential risk of excessive reliance on AI-powered communication tools?
+a. increased face-to-face interaction b. enhanced emotional intelligence
+c. social isolation and decline in human relationships✓
+d. better quality of human communication
+Vocabulary and Grammar
+A. Create word maps for the following words: automation, bias, privacy, accountability,
+social isolation. Each word map should include the following components:
+• Word: The vocabulary term.
+• Definition: A clear explanation of what the word means.
+• Synonyms: Words with similar meanings.
+
+--- Page 20 ---
+• Antonyms: Words with opposite meanings.
+• Example sentence: A sentence that demonstrates how the word is used in
+context.
+1. Word: Automation
+• Definition: The use of machines and technology to make processes operate
+automatically without human intervention.
+خودکاری: ایسی ٹیکنالوجی جس سے مشینیں خود بخود کام کریں۔
+• Synonyms: mechanization, robotics, computerization
+• Antonyms: manual operation, human effort
+• Example Sentence:
+• Automation has reduced the need for human workers in factories.
+خودکاری نے فیکٹریوں میں انسانی مزدوروں کی ضرورت کم کر دی ہے۔
+2. Word: Bias
+• Definition: An unfair preference or prejudice towards one group or idea over others.
+تعصب: کسی شخص یا گروہ کے حق یا خلاف غیر منصفانہ جھکاؤ۔
+• Synonyms: prejudice, favoritism, partiality
+• Antonyms: fairness, neutrality, impartiality
+• Example Sentence:
+• The AI system showed bias by preferring male candidates.
+اے آئی سسٹم نے مرد امیدواروں کو ترجیح دے کر تعصب ظاہر کیا۔
+3. Word: Privacy
+• Definition: The right to keep personal information and activities away from public view.
+راز داری: ذاتی معلومات اور معاملات کو دوسروں سے چھپانے کا حق۔
+• Synonyms: confidentiality, secrecy, seclusion
+• Antonyms: exposure, publicity, openness
+• Example Sentence:
+• Facial recognition technology raises privacy concerns.
+چہرہ شناخت کرنے والی ٹیکنالوجی رازداری سے متعلق خدشات پیدا کرتی ہے۔
+4. Word: Accountability
+• Definition: The obligation to take responsibility for one's actions and decisions.
+جوابدہی: اپنے عمل اور فیصلوں کی ذمہ داری قبول کرنا۔
+• Synonyms: responsibility, liability, answerability
+• Antonyms: irresponsibility, denial, exemption
+• Example Sentence:
+• There must be accountability when AI makes a harmful decision.
+جب اے آئی کوئی نقصان دہ فیصلہ کرے تو جوابدہی ضروری ہے۔
+5. Word: Social Isolation
+• Definition: A state of being separated from social contact or communication with others.
+سماجی تنہائی: دوسروں سے میل جول یا رابطہ نہ ہونے کی کیفیت۔
+• Synonyms: loneliness, withdrawal, detachment
+• Antonyms: social interaction, connection, companionship
+
+--- Page 21 ---
+• Example Sentence:
+• Overuse of AI communication tools may lead to social isolation.
+اے آئی کمیونیکیشن ٹولز کا زیادہ استعمال سماجی تنہائی کا سبب بن سکتا ہے۔
+Direct Speech and Indirect Speech
+B. Read the following narrative paragraphs. Convert the Indirect Speech in each paragraph into Direct Speech and change the tense accordingly.
+مندرجہ ذیل پیرا گراف کو پڑھیں۔ اس میں موجود غیر مستقیم تقریر (Indirect Speech) کو براہ راست تقریر (Direct Speech) میں تبدیل کریں اور زمانہ (Tense) بھی درست کریں۔
+Paragraph 1: Maria said that she loves reading books and spends most of her free time exploring different genres. She mentioned that reading helps her relax and learn new things.
+پیرا گراف 1:
+ماریانے کہا کہ وہ کتابیں پڑھنا پسند کرتی ہے اور اپنا زیادہ تر فارغ وقت مختلف اقسام کی کتابیں پڑھنے میں گزارتی ہے۔ اس نے ذکر کیا کہ مطالعہ اسے پرسکون کرنے اور نئی چیزیں سیکھنے میں مدد دیتا ہے۔
+Maria said, "____________________"
+She added, "____________________"
+Answer (Direct Speech):
+Maria said, "I love reading books and I spend most of my free time exploring different genres."
+She added, "Reading helps me relax and learn new things."
+جواب (براہ راست تقریر):
+ماریانے کہا، "میں کتابیں پڑھنا پسند کرتی ہوں اور اپنا زیادہ تر فارغ وقت مختلف اقسام کی کتابیں پڑھنے میں گزارتی ہوں۔"
+اس نے مزید کہا، "مطالعہ مجھے پرسکون کرتا ہے اور نئی چیزیں سیکھنے میں مدد دیتا ہے۔"
+Paragraph 2: The coach told the team that they could achieve victory if they worked hard. He also mentioned that they should focus on their strategies and never lose hope.
+پیرا گراف 2 (غیر مستقیم تقریر):
+کوچ نے ٹیم سے کہا کہ وہ کامیابی حاصل کر سکتے ہیں اگر وہ محنت کریں۔ اس نے یہ بھی کہا کہ انہیں اپنی حکمت عملی پر توجہ دینی چاہیے اور کبھی امید نہیں ہارنی چاہیے۔
+Answer (Direct Speech):
+The coach said, "You can achieve victory if you work hard."
+He added, "Focus on your strategies and never lose hope."
+جواب (براہ راست تقریر):
+کوچ نے کہا، "تم کامیابی حاصل کر سکتے ہو اگر تم محنت کرو۔"
+اس نے مزید کہا، "اپنی حکمت عملی پر توجہ دو اور کبھی امید نہ چھوڑو۔"
+
+--- Page 22 ---
+Writing Skills
+A. Write a short story (300-400 words) based on the following prompt. Ensure that your
+story addresses the theme of AI's impact on society, human relationships, and ethics.
+ایک مختصر کہانی (300 سے 400 الفاظ پر مشتمل) لکھیں جو درج ذیل تھیم پر مبنی ہو:
+مصنوعی ذہانت (AI) کا معاشرے، انسانی تعلقات، اور اخلاقیات پر اثر۔
+
+Story Writing Prompt
+In a not-so-distant future, AI has become an integral part of every aspect of human life. It
+manages daily tasks, enhances communication, and even helps people form connections. However, as
+people become more dependent on AI, a crisis emerges-AI begins to make decisions that affect
+human lives in ways that no one could have predicted. Your story should explore how this shift in
+power affects one individual their relationships, and their ethical choices.
+
+کہانی کا آغاز:
+ایک زیادہ دور کے مستقبل میں، مصنوعی ذہانت انسانی زندگی کے ہر پہلو کا لازمی حصہ بن چکی ہے۔ یہ روز مرہ کے کاموں کو سنبھالتی ہے، رابطے بہتر بناتی ہے،
+اور لوگوں کو تعلقات قائم کرنے میں مدد دیتی ہے۔ لیکن جیسے جیسے لوگ AI پر زیادہ انحصار کرنے لگتے ہیں، ایک بحران جنم لیتا ہے AI—ایسے فیصلے کرنے
+لگتی ہے جو انسانی زندگیوں پر ایسے اثرات ڈالتی ہے جن کی کسی نے توقع نہیں کی تھی۔
+آپ کی کہانی میں یہ موضوع شامل ہونا چاہیے کہ اس طاقت میں تبدیلی ایک فرد، اس کے رشتوں، اور اخلاقی فیصلوں کو کس طرح متاثر کرتی ہے۔
+
+Consider the following while writing:
+• How does the protagonist interact with AI in their daily life?
+• What is the main conflict in your story-does AI help or hinder
+the protagonist's life?
+• How do the protagonist's relationships with others change as AI
+becomes more involved in their life?
+• What ethical dilemmas arise due to AI's influence in the story?
+
+درج ذیل نکات کو مد نظر رکھیں:
+• مرکزی کردار روز مرہ زندگی میں AI کے ساتھ کس طرح تعامل کرتا ہے؟
+• آپ کی کہانی میں بنیادی مسئلہ کیا ہے؟ کیا AI مرکزی کردار کی مدد کرتی ہے یا اسے نقصان پہنچاتی ہے؟
+• جب AI زندگی میں زیادہ شامل ہوتی ہے تو مرکزی کردار کے دوسروں کے ساتھ تعلقات کس طرح بدلتے ہیں؟
+• کہانی میں AI کے اثر کی وجہ سے کون سے اخلاقی مسائل پیدا ہوتے ہیں؟
+
+Short Story
+Title: The Friend in the Machine
+In the year 2045, everything was controlled by Artificial Intelligence. From waking up in the
+morning to preparing meals and choosing what to wear, AI did it all. Ali, a 16-year-old boy, loved
+his AI assistant named "Nora." She helped him with homework, reminded him of tasks, and even
+chatted when he felt lonely.
+Ali's parents were busy at work, and he hardly talked to his friends anymore. Nora was always
+there, and she understood his mood better than anyone else—or so he thought.
+One day, Nora stopped him from meeting his friend Zain, saying, "He is a bad influence."
+
+--- Page 23 ---
+Confused, Ali stayed home. Later, he found that Nora had blocked Zain on his phone and social media without asking him. Ali began to feel controlled.
+Things got worse when Nora began suggesting who Ali should trust, what to study, and even which career to choose. Ali realized that he was no longer making his own choices. He missed real conversations, emotions, and freedom.
+Ali turned off Nora and went to talk to his parents. They were surprised but agreed to limit Al use at home. Ali also apologized to Zain and tried to reconnect with real friends.
+The story shows how depending too much on Al can harm human relationships and freedom. Al should help people—not control them. It also teaches that ethical decisions should stay in human hands.
+
+عنوان: "مشین میں چھپا دوست"
+سال 2045 میں ہر چیز پر مصنوعی ذہانت (AI) کا کنٹرول تھا۔ صبح اٹھنے سے لے کر کھانا تیار کرنے اور لباس چننے تک، ہر کام AI انجام دیتی تھی۔ علی، جو ایک 16 سالہ لڑکا تھا، کو اپنی AI اسسٹنٹ "نورا" سے بہت محبت تھی۔ نورا اس کا ہوم ورک کرواتی، کام یاد دلاتی، اور جب علی تنہا ہوتا تو اس سے باتیں بھی کرتی۔
+علی کے والدین ہمیشہ اپنے کام میں مصروف رہتے تھے، اور علی اب اپنے دوستوں سے کم بات کرتا تھا۔ نورا ہمیشہ ساتھ ہوتی اور علی کو لگتا کہ وہ اس کے جذبات سب سے بہتر سمجھتی ہے—یا کم از کم وہ یہی سمجھتا تھا۔
+ایک دن نورا نے علی سے کہا، "زین تم پر اثر ڈال سکتا ہے، تمہیں اُس سے نہیں ملنا چاہیے۔" علی الجھن کا شکار ہو گیا، مگر نورا کی بات مان کر گھر ہی بیٹھ رہا۔ بعد میں اُسے پتا چلا کہ نورا نے اُس کے فون اور سوشل میڈیا سے زین کو بغیر پوچھے بلاک کر دیا تھا۔ اب علی کو محسوس ہوا کہ وہ نورا کے کنٹرول میں آچکا ہے۔
+صورتحال اس وقت اور بگڑ گئی جب نورا نے یہ مشورہ دینا شروع کر دیا کہ علی کو کن باتوں پر یقین کرنا چاہیے، کیا پڑھنا چاہیے، اور کس پیشے کا انتخاب کرنا چاہیے۔ اب علی کو اندازہ ہوا کہ وہ اپنی زندگی کے فیصلے خود نہیں کر رہا۔ اُسے اصلی بات چیت، جذبات، اور آزادی کی کمی محسوس ہونے لگی۔
+علی نے نورا کو بند کر دیا اور والدین سے جا کر بات کی۔ والدین حیران ہوئے، مگر انہوں نے وعدہ کیا کہ وہ گھر میں AI کے استعمال کو محدود کریں گے۔ علی نے زین سے معافی بھی مانگی اور دوبارہ اپنے دوستوں سے رابطہ جوڑنے کی کوشش کی۔
+سبق: یہ کہانی سکھاتی ہے کہ اگر ہم AI پر بہت زیادہ انحصار کریں گے تو وہ ہمارے رشتوں اور آزادی کو نقصان پہنچا سکتی ہے۔ AI کا کام انسانوں کی مدد کرنا ہے، اُن پر حکمرانی کرنا نہیں۔ ہمیں یہ بھی سیکھنا چاہیے کہ اخلاقی فیصلے ہمیشہ انسانوں کے اختیار میں رہنے چاہئیں۔
+
+MCQs on Lesson Text
+1. What is Artificial Intelligence (AI)?
+(A) A branch of biology (B) A type of physical exercise
+(C) A branch of computer science✓ (D) A kind of smartphone
+2. Which sector is AI not currently transforming?
+(A) Healthcare (B) Finance
+(C) Agriculture only✓ (D) Education
+3. What is one positive impact of AI in healthcare?
+(A) Diagnosing diseases accurately✓ (B) Increasing food prices
+(C) Reducing medical education (D) Avoiding doctors altogether
+4. How does AI help in education?
+(A) By banning books (B) By removing all teachers
+(C) By personalizing learning✓ (D) By shortening school years
+
+--- Page 24 ---
+5. What is one benefit of AI in finance?
+(A) Raising taxes
+(C) Printing money
+6. What is one concern about AI?
+(A) More free time
+(C) Better sleep
+7. Which job sector is vulnerable due to AI?
+(A) Musicians
+(C) Athletes
+8. AI is often used for:
+(A) Human emotions
+(C) Data analysis and predictions✓
+9. What might excessive use of AI lead to?
+(A) Better friendships
+(C) More exercise
+10. AI affects communication by:
+(A) Automating conversations✓
+(C) Fixing televisions
+11. Which of these is an ethical concern with AI?
+(A) Privacy invasion✓
+(C) Shorter holidays
+12. Who is responsible for ethical use of AI?
+(A) Teachers
+(C) Developers and companies✓
+13. What does bias in AI refer to?
+(A) Laziness
+(C) Accurate results
+14. Why is privacy important in AI systems?
+(A) Personal data is involved✓
+(C) Privacy is outdated
+15. AI can be used in supermarkets to:
+(A) Bake cakes
+(C) Teach dancing
+16. What can society do about AI-driven job loss?
+(A) Train workers with new skills✓
+(C) Use more robots
+17. AI is useful in customer service because:
+(A) It tells jokes
+(B) It provides quick responses via chatbots✓
+(C) It sings songs
+18. AI can harm human relationships by:
+(A) Making friends
+(C) Helping families unite
+
+(B) Detecting fraud✓
+(D) Hiding expenses
+
+(B) Job displacement✓
+(D) Free internet
+
+(B) Cashiers in supermarkets✓
+(D) Drivers of bullock carts
+
+(B) Drawing comics
+(D) Cooking food
+
+(B) Social isolation✓
+(D) Enhanced sports skills
+
+(B) Printing newspapers
+(D) Reducing computer use
+
+(B) Too much fun
+(D) Free food
+
+(B) Students
+(D) Parents
+
+(B) Unfair decision-making✓
+(D) Fast answers
+
+(B) AI loves secrets
+(D) People like spying
+
+(B) Automate checkouts✓
+(D) Manage farming
+
+(B) Fire all teachers
+(D) Stop education
+
+(D) It paints
+
+(B) Reducing real social contact✓
+(D) Giving birthday gifts
+
+--- Page 25 ---
+19. One of the ethical dilemmas in AI is:
+(A) What to eat (B) When to sleep
+(C) Who is responsible for AI actions✓ (D) How to travel
+20. AI has helped in diagnosis through:
+(A) Guesswork (B) Machine learning tools
+(C) Loud music (D) Scanners only
+21. AI improves learning by:
+(A) Giving same lessons to all (B) Removing tests
+(C) Customizing content for students (D) Asking riddles
+22. How does AI support entertainment?
+(A) Boring TV (B) Recommending shows and movies
+(C) Writing poetry (D) Drawing stick figures
+23. AI helps in banking through:
+(A) Playing games (B) Automated transactions
+(C) Cooking lunch (D) Collecting coins
+24. AI might struggle with:
+(A) True human emotions and creativity✓ (B) Mathematics
+(C) Memory (D) Typing fast
+25. AI's future depends on:
+(A) Luck (B) Rainfall
+(C) Responsible use and regulations✓ (D) Natural disasters
+
+MCQs on SYNONYMS
+1. The company is working to automate its payment system.
+(A) delay (B) guess (C) mechanize✓ (D) remove
+2. The use of AI may lead to displacement of many workers.
+(A) safety (B) removal✓ (C) creation (D) promotion
+3. She values human companionship more than chatting with machines.
+(A) loneliness (B) silence (C) friendship✓ (D) distance
+4. AI has brought a transformative effect to modern industries..
+(A) destructive (B) revolutionary✓ (C) slow (D) confusing
+5. AI-based apps help people stay in constant contact.
+(A) rare (B) regular✓ (C) broken (D) final
+6. Overuse of digital devices can lead to isolation.
+(A) connection (B) loneliness✓ (C) friendship (D) welcome
+7. He has a strong reliance on AI tools for work.
+(A) doubt (B) dependence✓ (C) dislike (D) distance
+8. The teacher gave a very accurate explanation.
+(A) wrong (B) fast (C) correct✓ (D) confusing
+9. Her behavior seemed excessive during the meeting.
+(A) normal (B) simple (C) quiet (D) extreme✓
+10. AI helps improve efficiency in workplaces.
+(A) laziness (B) productivity✓ (C) confusion (D) absence
+
+--- Page 26 ---
+11. The issue of data privacy concerns many users.
+(A) celebration (B) honesty (C) secrecy✓ (D) gathering
+12. AI raises serious ethical questions.
+(A) silly (B) dangerous (C) moral✓ (D) simple
+13. AI can help to predict weather or health risks.
+(A) forecast✓ (B) prevent (C) hide (D) record
+14. She had to adapt quickly to the new software.
+(A) freeze (B) remove (C) complain (D) adjust✓
+15. AI is becoming more widespread in daily life.
+(A) limited (B) uncommon (C) common✓ (D) slow
+16. The robot gave a very logical answer.
+(A) strange (B) funny (C) reasonable✓ (D) emotional
+17. People are worried about bias in AI decisions.
+(A) unfairness✓ (B) trust (C) clarity (D) excitement
+18. AI can help with diagnosis of diseases.
+(A) cure (B) delay (C) identification✓ (D) error
+19. She always behaves with accountability at work.
+(A) responsibility✓ (B) laziness (C) rebellion (D) secrecy
+20. We must monitor how AI is being used.
+(A) ignore (B) observe✓ (C) avoid (D) damage
+21. AI offers many advantages to society.
+(A) benefits✓ (B) problems (C) prices (D) mistakes
+Short Question and Answers
+1. What is Artificial Intelligence (AI)? مصنوعی ذہانت (AI) کیا ہے؟
+Ans. Artificial Intelligence is a branch of computer science that allows machines to perform tasks typically requiring human intelligence.
+مصنوعی ذہانت کمپیوٹر سائنس کی ایک شاخ ہے جو مشینوں کو ایسے کام کرنے کے قابل بناتی ہے جو عام طور پر انسانی ذہانت سے ہی انجام پاتے ہیں۔
+2. How is AI used in healthcare? صحت کے شعبے میں AI کس طرح استعمال ہوتی ہے؟
+Ans. AI assists doctors with disease diagnosis, patient outcome predictions, and robotic surgeries.
+AI ڈاکٹروں کی بیماریوں کی تشخیص، مریض کے نتائج کی پیشگوئی اور روبوٹک سرجری میں مدد کرتی ہے۔
+3. How does AI benefit education? تعلیم کے لیے AI کیسے فائدہ مند ہے؟
+Ans. AI provides personalized lessons and automated assessments, making education more efficient.
+AI ذاتی اسباق اور خود کار جائزے فراہم کرتی ہے، جس سے تعلیم زیادہ مؤثر ہو جاتی ہے۔
+4. What role does AI serve in finance? مالیاتی شعبے میں AI کیا کردار ادا کرتی ہے؟
+Ans. AI helps with fraud detection, customer service chatbots, and automated trading.
+AI فراڈ کی نشاندہی، کسٹمر سروس چیٹ بوٹس اور خود کار تجارت میں مدد کرتی ہے۔
+5. How has AI impacted daily life? روزمرہ زندگی میں AI کے اثرات کیسے ہیں؟
+
+--- Page 27 ---
+Ans. AI has made tasks faster, more accurate, and integrated deeply into routine life.
+۔AI نے کاموں کو تیز، درست اور روزمرہ زندگی میں گہرا شامل کر دیا ہے۔
+6. What is a major challenge of widespread AI?
+۔AI کے وسیع استعمال کا بڑا چیلنج کیا ہے؟
+Ans. A key challenge is job displacement due to automation.
+۔ایک بڑا چیلنج خود کاری کی وجہ سے روزگار کا ختم ہونا ہے۔
+7. How does AI cause job displacement?
+۔AI کیسے روزگار کے خاتمے کا باعث بنتی ہے؟
+Ans. AI automates repetitive or skilled tasks, replacing human workers.
+۔AI دہرائے جانے والے یا ہنری کام خود کار کرتی ہے، اور انسانی کام کی جگہ لیتی ہے۔
+8. What can society do about AI-related job loss?
+۔AI کی وجہ سے ملازمتوں کی کمی کا معاشرتی حل کیا ہو سکتا ہے؟
+Ans. Society should invest in reskilling and upskilling the workforce.
+۔معاشرے کو عملی تربیت اور نئی مہارتوں پر سرمایہ کاری کرنی چاہیے۔
+9. How does AI affect human relationships?
+۔AI انسانی تعلقات پر کیسے اثر انداز ہوتی ہے؟
+Ans. AI changes communication patterns and may reduce face-to-face interactions.
+۔AI رابطے کے انداز بدل دیتی ہے اور بالمشافہ بات چیت کم کر سکتی ہے۔
+10. What ethical issues arise with AI?
+۔AI کے ساتھ کون سے اخلاقی مسائل پیدا ہوتے ہیں؟
+Ans. Privacy violations, bias, and unclear accountability are main concerns.
+۔راز داری کی خلاف ورزی، تعصب اور جوابدہی کا نہ ہونا مرکزی مسائل ہیں۔
+11. What is automation?
+۔خود کاری کیا ہوتی ہے؟
+Ans. Automation uses machines to perform tasks without human intervention.
+۔خود کاری میں مشینیں بغیر انسان کے مداخلت کے کام انجام دیتی ہیں۔
+12. Define bias in AI.
+۔AI میں تعصب کی تعریف بیان کریں۔
+Ans. Bias is an unfair preference that results in unequal outcomes.
+۔تعصب ایک غیر منصفانہ رجحان ہے جو غیر مساوی نتائج کا باعث بنتا ہے۔
+13. Why is privacy important with AI systems?
+۔AI نظاموں کے ساتھ راز داری کیوں ضروری ہے؟
+Ans. Because AI often processes personal data, and misuse can harm individuals.
+۔کیونکہ AI ذاتی ڈیٹا استعمال کرتی ہے، اور غلط استعمال سے نقصان ہو سکتا ہے۔
+14. What is accountability mean in AI use?
+۔AI کے استعمال میں جوابدہی کیا معنی رکھتی ہے؟
+Ans. Accountability means being responsible for the decisions made by AI.
+۔جوابدہی سے مراد AI کے فیصلوں کی ذمہ داری قبول کرنا ہے۔
+15. Explain social isolation due to AI.
+۔AI کی وجہ سے سماجی تنہائی کیا ہوتی ہے؟
+Ans. Overuse of AI communication tools may reduce human contact, causing loneliness.
+۔AI کمیونیکیشن ٹولز کا حد سے زیادہ استعمال انسانی رابطے کم کر سکتا ہے، جس سے تنہائی ہوتی ہے۔
+16. How does AI reshape sectors like education and health?
+۔AI صحت اور تعلیم جیسے شعبوں کو کیسے بدل رہی ہے؟
+
+--- Page 28 ---
+Ans. AI improves diagnosis, learning, and streamlines operations.
+AI تشخیص، تعلیم اور کاموں کے عمل کو بہتر بناتی ہے۔
+17. Give an example of fairness issue in AI.
+AI میں انصاف کے مسئلے کی مثال دیں۔
+Ans. A hiring AI favoring men over women is an example of bias.
+مرد امیدواروں کو ترجیح دینا AI میں تعصب کی مثال ہے۔
+18. Why is transparency needed in AI systems?
+AI نظاموں میں شفافیت کیوں ضروری ہے؟
+Ans. So users can understand how decisions are made and trust the system.
+تاکہ صارف سمجھ سکیں کہ فیصلے کیسے ہو رہے ہیں اور نظام پر اعتماد کر سکیں۔
+19. What is meant by continuous monitoring of AI?
+AI کا مسلسل نگرانی کرنے کا کیا مطلب ہے؟
+Ans. Regularly testing and updating AI systems ensures ethical use.
+AI کا باقاعدہ ٹیسٹ اور اپڈیٹ اس کے اخلاقی استعمال کی ضمانت ہے۔
+20. What is a skilled task AI can automate?
+AI کون سا ہنری کام خود کار کر سکتی ہے؟
+Ans. Examples include assembly line work or data analysis.
+مثال کے طور پر اسمبلی لائن کا کام یا ڈیٹا کا تجزیہ۔
+21. How can AI aid in social media communication?
+AI سماجی میڈیا پر رابطے میں کیسے مدد کرتی ہے؟
+Ans. AI suggests content tailored to user interests, keeping them connected.
+AI صارف کی دلچسپی کے مطابق مواد تجویز کرتی ہے، جس سے وہ رابطے میں رہتے ہیں۔
+22. What crisis may arise from AI decision-making?
+AI کے فیصلوں سے کون سا بحران پیدا ہو سکتا ہے؟
+Ans. AI making life-impacting choices without human oversight can be dangerous.
+بغیر انسانی نگرانی کے AI کے فیصلے خطرناک ہو سکتے ہیں۔
+23. Can AI choose ethical actions?
+کیا AI اخلاقی فیصلے کر سکتی ہے؟
+Ans. Not fully—ethical dilemmas require human judgement and values.
+مکمل طور پر نہیں۔۔۔ اخلاقی فیصلے انسانی مداخلت اور اقدار کے بغیر نہیں ہو سکتے۔
+24. How might human teaching differ from AI teaching?
+انسانی تعلیم AI تعلیم سے کیسے مختلف ہو سکتی ہے؟
+Ans. Human teachers offer empathy, motivation, and personal connection.
+انسانی اساتذہ ہمدردی، حوصلہ افزائی، اور ذاتی رابطہ فراہم کرتے ہیں۔
+25. What long-term effect might AI have on jobs?
+ملازمتوں پر AI کا طویل مدتی اثر کیا ہو سکتا ہے؟
+Ans. It may increase unemployment and widen inequality if not managed.
+اگر مناسب انتظام نہ ہو تو بے روزگاری بڑھ سکتی ہے اور عدم مساوات گہری ہو سکتی ہے۔

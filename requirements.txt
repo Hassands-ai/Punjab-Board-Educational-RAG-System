@@ -1,0 +1,31 @@
+# ==========================
+# Educational RAG System
+# ==========================
+
+langchain
+langchain-community
+langchain-core
+langchain-chroma
+
+chromadb
+
+sentence-transformers
+transformers
+torch
+
+groq
+
+python-dotenv
+
+pypdf
+
+fastapi
+uvicorn
+
+streamlit
+
+numpy
+pandas
+
+huggingface-hub
+tokenizers
